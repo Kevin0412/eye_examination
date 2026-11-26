@@ -13,3 +13,13 @@ eyesight=diameter_of_pixel(mm)\*Esize/distance(mm)\*10800/pi
 视力为1.0表示您可以分辨1'的视角。如果您的视力为1.0，屏幕为15.6英寸，1920x1080像素，则在62厘米的距离处您可以清楚地看到屏幕的每个像素。公式如下：
 像素直径（毫米）=屏幕尺寸（英寸）/(X方向像素^2+Y方向像素^2)^0.5\*25.4
 视力=像素直径（毫米）\*Esize/距离（毫米）\*10800/圆周率
+
+## Automatic rendering / 自动渲染
+
+[![Render gallery](https://github.com/Kevin0412/eye_examination/actions/workflows/render-gallery.yml/badge.svg)](https://github.com/Kevin0412/eye_examination/actions/workflows/render-gallery.yml)
+
+![Generated preview](docs/generated/preview.webp)
+
+Deterministic rendering from the original draw_Es.py (visual demonstration, not a calibrated clinical eye test).
+
+[Download workflow artifacts](https://github.com/Kevin0412/eye_examination/actions).
